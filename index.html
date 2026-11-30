@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Jungle Escape 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud" class="hidden">
+  <div class="stat"><span id="hud-dist">0</span> m</div>
+  <button id="btn-pause" aria-label="Pausar">II</button>
+</div>
+
+<div id="toast" class="hidden"></div>
+
+<section id="menu" class="screen">
+  <h1>Jungle Escape <span>3D</span></h1>
+  <p class="sub">Roubou o artefato. Agora corra.</p>
+  <button id="btn-play" class="primary">JOGAR</button>
+  <p class="help">
+    A / D ou ← →: mudar de faixa &nbsp;·&nbsp; W ou ↑: saltar &nbsp;·&nbsp; S ou ↓: deslizar<br>
+    Espaço: iniciar &nbsp;·&nbsp; ESC: pausar &nbsp;·&nbsp; No celular: deslize na tela
+  </p>
+</section>
+
+<section id="pause" class="screen hidden">
+  <h2>Pausado</h2>
+  <button id="btn-resume" class="primary">CONTINUAR</button>
+  <button id="btn-restart">REINICIAR</button>
+  <button id="btn-menu">MENU PRINCIPAL</button>
+</section>
+
+<section id="over" class="screen hidden">
+  <h2>Fim da corrida</h2>
+  <p id="over-stats" class="stats"></p>
+  <button id="btn-again" class="primary">JOGAR NOVAMENTE</button>
+  <button id="btn-over-menu">MENU PRINCIPAL</button>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

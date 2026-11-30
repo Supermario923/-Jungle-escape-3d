@@ -1,0 +1,36 @@
+:root{
+  --moss:#2f5d3a; --leaf:#7cc24f; --gold:#f2b632; --stone:#1b2a1f; --bone:#f3ecd8;
+  --font:'Trebuchet MS','Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--stone);font-family:var(--font);color:var(--bone);touch-action:none;user-select:none}
+#game{position:fixed;inset:0;width:100%;height:100%;display:block}
+
+.hidden{display:none!important}
+
+.screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;
+  background:radial-gradient(ellipse at center,rgba(20,40,25,.55),rgba(8,16,10,.88))}
+h1{font-size:clamp(38px,9vw,84px);line-height:1;letter-spacing:1px;text-shadow:0 4px 0 #0c1a10}
+h1 span{color:var(--gold)}
+h2{font-size:clamp(30px,6vw,48px)}
+.sub{opacity:.8;font-size:clamp(14px,2.4vw,20px)}
+.help{margin-top:12px;font-size:13px;opacity:.65;line-height:1.8;max-width:520px}
+
+button{font:inherit;font-weight:700;color:var(--bone);background:rgba(243,236,216,.12);border:2px solid rgba(243,236,216,.35);
+  border-radius:12px;padding:12px 28px;min-width:230px;cursor:pointer;transition:transform .12s,background .12s}
+button:hover{background:rgba(243,236,216,.22)}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button.primary{background:var(--gold);color:#2a1d02;border-color:var(--gold);font-size:22px;padding:14px 40px}
+button.primary:hover{background:#ffc94d}
+
+#hud{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:flex-start;padding:max(14px,env(safe-area-inset-top)) 16px 0;pointer-events:none}
+.stat{font-size:clamp(22px,4vw,34px);font-weight:700;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+#btn-pause{pointer-events:auto;min-width:0;width:44px;height:44px;padding:0;border-radius:50%;font-size:16px}
+
+@media (prefers-reduced-motion:reduce){button{transition:none}}
+
+.stats{font-size:clamp(18px,3vw,24px);line-height:1.9}
+.stats b{color:var(--gold)}
+
+#toast{position:fixed;top:22%;left:50%;transform:translateX(-50%);font-size:clamp(24px,5vw,40px);font-weight:700;color:var(--gold);text-shadow:0 3px 8px rgba(0,0,0,.7);pointer-events:none;white-space:nowrap}
